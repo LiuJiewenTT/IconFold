@@ -1,10 +1,13 @@
 # IconFold
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
  A series of tools made for folders' icons. It's aimed to manage the icon used.
  
  This toolkit is made **for Windows** platform.
 
 ## Installation
- Thers is no need of installation. Just store these things in some place.
+ Theres is no installation, just put these files in some place.
 
  There might be some EXE version. (That is, programs being packed into *.exe* files.)
 
@@ -83,4 +86,4 @@ del /F /A:A res_ico\*
 
 ## License
 
-**MIT**
+**MITNC-1.0**
